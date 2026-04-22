@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Indirect Tax · Agentic Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <div class="brand-mark">EY</div>
+      <span class="brand-sep">×</span>
+      <div class="brand-mark alt">A</div>
+      <span class="brand-tag">Indirect Tax · Agentic</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#hero" class="nav-link active">Overview</a>
+      <a href="#dashboard" class="nav-link">Dashboard</a>
+      <a href="#towers" class="nav-link">Towers</a>
+      <a href="#agents" class="nav-link">Agents</a>
+      <a href="#human" class="nav-link">Human-AI</a>
+      <a href="#roadmap" class="nav-link">Roadmap</a>
+      <a href="#business-case" class="nav-link">Business Case</a>
+    </nav>
+    <div class="nav-meta">
+      <span class="pulse-dot"></span>
+      <span>Live · 2026</span>
+    </div>
+  </div>
+  <div class="nav-progress" id="navProgress"></div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="section hero">
+  <div class="grid-bg"></div>
+  <div class="hero-inner">
+    <div class="eyebrow reveal">TRANSFORMATION · ABEX · INDIRECT TAX · 2026</div>
+    <h1 class="hero-title reveal">
+      Indirect Tax,<br/>
+      <span class="grad">reimagined with AI.</span>
+    </h1>
+    <p class="hero-sub reveal">
+      Driving Indirect Tax excellence with an AI-scalable solution across
+      <em>compliance</em>, <em>litigation</em> and <em>governance</em>.
+    </p>
+    <p class="hero-lede reveal">
+      From effort-led compliance to outcome-led autonomy — AI agents manage returns,
+      reconciliations and notices, with expertise embedded through design and oversight.
+    </p>
+
+    <div class="pillars">
+      <article class="pillar reveal" style="--d:.05s">
+        <div class="pillar-num">PILLAR I</div>
+        <h3>Autonomous Compliance</h3>
+        <div class="pillar-bar"><span></span></div>
+      </article>
+      <article class="pillar reveal" style="--d:.15s">
+        <div class="pillar-num">PILLAR II</div>
+        <h3>Data-driven Litigation</h3>
+        <div class="pillar-bar"><span></span></div>
+      </article>
+      <article class="pillar reveal" style="--d:.25s">
+        <div class="pillar-num">PILLAR III</div>
+        <h3>Continuous Governance</h3>
+        <div class="pillar-bar"><span></span></div>
+      </article>
+    </div>
+
+    <a href="#dashboard" class="cta reveal">SEE WHAT CHANGES <span>→</span></a>
+  </div>
+  <div class="hero-orb"></div>
+</section>
+
+<!-- ============ DASHBOARD ============ -->
+<section id="dashboard" class="section">
+  <div class="section-tag">01 · FTE DASHBOARD</div>
+  <h2 class="section-title reveal">The impact, at a glance.</h2>
+  <p class="section-sub reveal">
+    <strong>94 FTEs</strong> considered for the agentic use case.
+    <strong class="hl">56 liberated</strong> by automation.
+  </p>
+
+  <div class="stats">
+    <a href="#towers" class="stat clickable reveal" style="--d:.05s">
+      <div class="stat-label">Total processes reimagined</div>
+      <div class="stat-value" data-count="11">0</div>
+      <div class="stat-foot accent">Click to view towers →</div>
+    </a>
+    <div class="stat reveal" style="--d:.1s">
+      <div class="stat-label">Total FTEs</div>
+      <div class="stat-value" data-count="101">0</div>
+      <div class="stat-foot">Across all processes</div>
+    </div>
+    <button class="stat clickable danger reveal" id="notCoveredBtn" style="--d:.15s">
+      <div class="stat-label">FTEs not considered</div>
+      <div class="stat-value" data-count="7">0</div>
+      <div class="stat-foot danger">Click to see what's excluded →</div>
+    </button>
+    <div class="stat reveal" style="--d:.2s">
+      <div class="stat-label">FTEs considered</div>
+      <div class="stat-value" data-count="94">0</div>
+      <div class="stat-foot">Across PT 1–11</div>
+    </div>
+    <div class="stat saved reveal" style="--d:.25s">
+      <div class="stat-label">FTEs saved</div>
+      <div class="stat-value" data-count="56">0</div>
+      <div class="stat-foot">Liberated by automation</div>
+    </div>
+    <div class="stat retained reveal" style="--d:.3s">
+      <div class="stat-label">FTEs retained</div>
+      <div class="stat-value" data-count="38">0</div>
+      <div class="stat-foot">Review &amp; approval</div>
+    </div>
+  </div>
+
+  <div class="bar-vis reveal">
+    <div class="bar-row">
+      <span class="bar-key">SAVED</span>
+      <div class="bar"><div class="bar-fill saved-fill" data-pct="59"></div></div>
+      <span class="bar-val">56 / 94</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-key">RETAINED</span>
+      <div class="bar"><div class="bar-fill retained-fill" data-pct="41"></div></div>
+      <span class="bar-val">38 / 94</span>
+    </div>
+  </div>
+
+  <div class="dash-cta">
+    <a href="#agents" class="ghost">Explore the Agentic Framework →</a>
+    <a href="#roadmap" class="ghost">Jump to Vision 2027 →</a>
+  </div>
+</section>
+
+<!-- ============ PROCESS TOWERS ============ -->
+<section id="towers" class="section dark">
+  <div class="section-tag">02 · PROCESS TOWERS</div>
+  <h2 class="section-title reveal">11 Towers, 3 Categories.</h2>
+  <p class="section-sub reveal">Click any tower to explore the AI Agent · HITL · HOTL breakdown.</p>
+
+  <div class="filter-row reveal">
+    <button class="chip active" data-filter="all">All Towers (11)</button>
+    <button class="chip" data-filter="compliance">Compliance (PT 1–8)</button>
+    <button class="chip" data-filter="litigation">Litigation &amp; Notice (PT 9–10)</button>
+    <button class="chip" data-filter="governance">Governance (PT 11)</button>
+  </div>
+
+  <div class="towers" id="towersGrid"></div>
+</section>
+
+<!-- ============ AGENT STACK ============ -->
+<section id="agents" class="section">
+  <div class="section-tag">03 · AGENTIC FRAMEWORK</div>
+  <h2 class="section-title reveal">The Agent Stack.</h2>
+  <p class="section-sub reveal">Coordinated by <em>One</em>, executed by <em>Many</em>.</p>
+
+  <div class="mesh-stage reveal" id="meshStage">
+    <div class="mesh-hint" id="meshHint"><span>▾ Click the Orchestrator to reveal the agentic layer ↓</span></div>
+
+    <!-- L0 -->
+    <div class="mesh-row" data-level="0">
+      <div class="layer-tag">L0 · CONTROL PLANE</div>
+      <button class="mnode root" data-node="orch" aria-expanded="false">
+        <div class="orb"><span class="orb-core"></span><span class="orb-ring"></span><span class="orb-ring d2"></span></div>
+        <div class="mnode-text">
+          <strong>Orchestrator</strong>
+          <small>Planner · Router · Supervisor</small>
+        </div>
+        <span class="caret">▾</span>
+      </button>
+    </div>
+
+    <!-- L1 -->
+    <div class="mesh-row hidden" data-level="1">
+      <div class="layer-tag">L1 · DOMAIN ROUTERS</div>
+      <div class="mesh-grid two">
+        <button class="mnode domain compliance-tone" data-node="compliance" aria-expanded="false">
+          <strong>Compliance</strong>
+          <small>Returns · Reconciliation · Refund</small>
+          <span class="caret">▾</span>
+        </button>
+        <button class="mnode domain litigation-tone" data-node="litigation" aria-expanded="false">
+          <strong>Litigation &amp; Audit</strong>
+          <small>Notice · Audit · Governance</small>
+          <span class="caret">▾</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- L2 -->
+    <div class="mesh-row hidden" data-level="2">
+      <div class="layer-tag">L2 · SPECIALIST WORKERS</div>
+      <div class="mesh-branch collapsed" data-parent="compliance">
+        <div class="branch-tag compliance-tone">COMPLIANCE WORKERS</div>
+        <div class="mesh-grid four">
+          <div class="mnode worker" data-group="compliance"><b>GSTR Engine</b><small>1 · 3B · 6 · 9/9C</small></div>
+          <div class="mnode worker" data-group="compliance"><b>Reco Engine</b><small>2B · TDS · E-Way</small></div>
+          <div class="mnode worker" data-group="compliance"><b>Refund Bot</b><small>Filing · Tracking</small></div>
+          <div class="mnode worker" data-group="compliance"><b>ITC Bot</b><small>Eligibility · Reversal</small></div>
+        </div>
+      </div>
+      <div class="mesh-branch collapsed" data-parent="litigation">
+        <div class="branch-tag litigation-tone">LITIGATION &amp; AUDIT WORKERS</div>
+        <div class="mesh-grid four">
+          <div class="mnode worker" data-group="litigation"><b>Notice Bot</b><small>Drafting · Reply</small></div>
+          <div class="mnode worker" data-group="litigation"><b>Audit Bot</b><small>Evidence · Q&amp;A</small></div>
+          <div class="mnode worker" data-group="litigation"><b>Litigation Tracker</b><small>Due dates · Alerts</small></div>
+          <div class="mnode worker" data-group="litigation"><b>Gov Bot</b><small>MIS · Health</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- L3 Tools -->
+    <div class="mesh-row hidden" data-level="3">
+      <div class="layer-tag">RAG &amp; TOOLS · SHARED CONTEXT</div>
+      <div class="mnode tool">
+        <div class="tools">
+          <span>SAP / ERP</span><span>EDL</span><span>GSTIN Portal</span>
+          <span>Cygnet</span><span>Super Tax (ASP)</span><span>Legal DB</span>
+        </div>
+      </div>
+    </div>
+
+    <svg class="mesh-edges" id="meshEdges" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<!-- ============ HUMAN-AI ARCH ============ -->
+<section id="human" class="section dark">
+  <div class="section-tag">04 · THE HUMAN-AI ARCHITECTURE</div>
+  <h2 class="section-title reveal">Autonomous by Default,<br/>Human for Oversight.</h2>
+  <p class="section-sub reveal">
+    A foundation of trusted data, an agentic layer of coordinated specialists, and a
+    human oversight layer that supervises by exception.
+  </p>
+
+  <div class="arch">
+    <div class="arch-layer reveal" data-layer="L3">
+      <div class="arch-head">
+        <div>
+          <div class="arch-tag">L3 · HUMAN OVERSIGHT</div>
+          <h3>HITL · HOTL</h3>
+        </div>
+        <div class="arch-metric retained-tone">→ 38 FTE RETAINED</div>
+      </div>
+      <p>Rapid Response Teams interpret and approve. Strategic Supervisors monitor compliance health and intervene only by exception. Special Event Teams assemble for novel events — M&amp;A, major changes in law, complex precedents.</p>
+      <div class="arch-pills">
+        <span>Active Approvers</span><span>Strategic Supervisors</span><span>Novel Event Handlers</span>
+      </div>
+    </div>
+
+    <div class="arch-layer mesh reveal" data-layer="L2">
+      <div class="arch-head">
+        <div>
+          <div class="arch-tag">L2 · AGENTIC MESH</div>
+          <h3>Multi-Agent Mesh with Orchestrator</h3>
+        </div>
+        <div class="arch-metric saved-tone">↑ 56 FTE LIBERATED</div>
+      </div>
+      <p>A control-plane Orchestrator sequences work across specialist agents — Returns, Reconciliation, Refund, Notice, Audit and Governance — each grounded in company context through shared tools and retrieval.</p>
+      <div class="arch-pills">
+        <span>Orchestrator</span><span>Domain Routers</span><span>Specialist Workers</span><span>RAG &amp; Tools</span>
+      </div>
+    </div>
+
+    <div class="arch-layer reveal" data-layer="L1">
+      <div class="arch-head">
+        <div>
+          <div class="arch-tag">L1 · DATA &amp; KNOWLEDGE</div>
+          <h3>Input &amp; Business Context Core</h3>
+        </div>
+        <div class="arch-metric">SOURCE · CONTEXT · LEGAL</div>
+      </div>
+      <p>Transactional and master data from SAP and the Enterprise Data Lake, taking into consideration SOPs, group guidelines and a legal knowledge base feeding every agent decision.</p>
+      <div class="arch-pills">
+        <span>SAP / ERP</span><span>EDL</span><span>GSTIN Portal</span><span>Cygnet</span><span>Super Tax (ASP)</span><span>Legal DB</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROADMAP ============ -->
+<section id="roadmap" class="section">
+  <div class="section-tag">05 · NORTH STAR · 31 MAY 2027</div>
+  <h2 class="section-title reveal">Vision 2027 · Indirect Tax Northstar</h2>
+  <p class="section-sub reveal">
+    Two ways to reach the same horizon over a twelve-month journey beginning <strong>1 June 2026</strong>.
+    Each approach delivers the full agentic footprint across all <strong>14 servers</strong>.
+  </p>
+
+  <div class="approach-toggle reveal">
+    <button class="chip active" data-approach="1">Approach 01 · Process by Process</button>
+    <button class="chip" data-approach="2">Approach 02 · Server by Server</button>
+  </div>
+
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<!-- ============ BUSINESS CASE ============ -->
+<section id="business-case" class="section dark">
+  <div class="section-tag">06 · BUSINESS CASE</div>
+  <h2 class="section-title reveal">From savings to strategy.</h2>
+  <p class="section-sub reveal">
+    Model the economic impact and trace the path to a fully autonomous IDT function.
+  </p>
+
+  <div class="biz">
+    <div class="biz-card reveal">
+      <h3>ROI Calculator</h3>
+      <p class="muted">Adjust the assumptions to model annual benefit.</p>
+
+      <div class="slider-group">
+        <label>FTE Saved <output id="oFte">56</output></label>
+        <input type="range" id="iFte" min="0" max="94" value="56" />
+      </div>
+      <div class="slider-group">
+        <label>Avg annual FTE cost (₹ Lakh) <output id="oCost">12</output></label>
+        <input type="range" id="iCost" min="4" max="40" value="12" />
+      </div>
+      <div class="slider-group">
+        <label>Platform &amp; Build (₹ Cr · one-time) <output id="oPlat">8</output></label>
+        <input type="range" id="iPlat" min="0" max="40" value="8" />
+      </div>
+      <div class="slider-group">
+        <label>Annual run cost (₹ Cr) <output id="oRun">2</output></label>
+        <input type="range" id="iRun" min="0" max="20" step="0.5" value="2" />
+      </div>
+    </div>
+
+    <div class="biz-card impact reveal">
+      <h3>Projected Impact</h3>
+      <div class="kpi"><span>Gross annual savings</span><strong id="kGross">₹ 0.00 Cr</strong></div>
+      <div class="kpi"><span>Less run cost</span><strong id="kLess">₹ 0.00 Cr</strong></div>
+      <div class="kpi big"><span>Net annual benefit</span><strong id="kNet">₹ 0.00 Cr</strong></div>
+      <div class="kpi"><span>Payback period</span><strong id="kPay">∞ months</strong></div>
+      <div class="kpi"><span>3-Year ROI</span><strong id="kRoi">0%</strong></div>
+      <p class="footnote">* Indicative model. Excludes value from accuracy gains, faster cycle times, audit defensibility and reduced litigation exposure.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div>EY · Adani · Indirect Tax · Confidential</div>
+  <a href="#hero" class="up">↑</a>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal-overlay" id="modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
